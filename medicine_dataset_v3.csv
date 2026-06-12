@@ -1,0 +1,751 @@
+Name,Description,Price,Quantity,Category,ImageURL
+Sertraline 500mg,Used to treat depression and anxiety.,44.03,138,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,88.56,428,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 50mg,Treats high blood pressure and protects kidneys.,111.66,341,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 50mg,Treats high blood pressure and protects kidneys.,10.4,349,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,79.28,358,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,33.32,111,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,80.29,106,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,66.04,467,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,99.15,162,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,118.94,267,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 250mg,Used to lower cholesterol and prevent heart disease.,40.57,74,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,23.13,221,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,77.41,44,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,17.85,243,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 500mg,Antibiotic used to treat bacterial infections.,12.28,156,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,115.79,278,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 10mg,Used to treat heartburn and stomach ulcers.,29.54,188,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,3.52,196,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,94.8,153,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,48.41,268,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 20mg,Used to treat heartburn and stomach ulcers.,70.87,365,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 50mg,Diuretic used to treat fluid retention.,76.45,375,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,43.03,52,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,95.73,454,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,11.93,208,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,104.75,218,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,15.19,466,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,55.54,344,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,55.53,390,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,24.55,490,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 100mg,Common antibiotic for respiratory infections.,22.89,248,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,115.49,336,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,57.87,71,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,70.1,122,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,83.34,283,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,80.09,138,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,9.28,327,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,85.25,478,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,3.91,247,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,74.64,206,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 10mg,Diuretic used to treat fluid retention.,2.97,201,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,79.31,478,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,47.52,322,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,53.17,423,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,18.53,152,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,63.06,173,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 10mg,Quick-relief inhaler for breathing issues.,96.62,464,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,32.17,340,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 10mg,Used for pain relief and blood thinning.,36.68,223,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,50.38,128,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,48.97,458,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,17.18,29,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,36.06,100,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,70.8,45,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,89.53,120,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 50mg,Corticosteroid used to reduce inflammation.,45.28,173,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,90.1,496,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,111.51,469,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,94.18,159,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,63.51,290,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,88.5,466,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,20.3,166,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 100mg,Relieves pain and reduces fever.,14.96,138,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 20mg,Used for pain relief and blood thinning.,71.64,444,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,66.8,212,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,91.47,27,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 250mg,Used to lower cholesterol and prevent heart disease.,51.48,365,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,10.08,46,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,82.67,119,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,92.71,283,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,81.56,429,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,97.47,47,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,54.63,26,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,63.62,84,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 10mg,Used for pain relief and blood thinning.,72.18,110,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 250mg,Diuretic used to treat fluid retention.,53.18,99,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 50mg,Relieves pain and reduces fever.,66.44,325,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,15.83,399,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 50mg,Diuretic used to treat fluid retention.,45.14,209,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,79.31,305,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,102.64,261,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,9.66,276,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,49.8,495,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,69.79,116,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 250mg,Used to lower cholesterol and prevent heart disease.,47.71,193,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 10mg,Used to control high blood sugar in type 2 diabetes.,88.69,498,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,111.71,286,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 500mg,Diuretic used to treat fluid retention.,61.18,314,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,71.83,496,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,89.18,341,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 10mg,Diuretic used to treat fluid retention.,36.63,148,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,98.94,426,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,23.32,290,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,49.14,158,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,99.9,118,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,93.83,249,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,5.5,111,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,67.1,79,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,36.21,471,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 250mg,Used to lower cholesterol and prevent heart disease.,68.2,352,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,94.48,429,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,97.16,386,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,58.85,302,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,18.17,317,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,45.95,166,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 20mg,Used to treat heartburn and stomach ulcers.,107.21,370,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,108.89,156,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 10mg,Common antibiotic for respiratory infections.,106.99,337,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,45.44,350,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,26.34,472,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 20mg,Relieves pain and reduces fever.,78.36,53,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,95.93,71,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,25.7,26,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,83.94,31,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,77.15,307,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,54.73,240,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,71.24,463,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,3.07,82,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,18.3,351,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 50mg,Relieves pain and reduces fever.,82.7,122,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,118.44,365,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,115.66,215,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,65.61,314,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,36.48,368,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 500mg,Antibiotic used to treat bacterial infections.,55.91,211,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 20mg,Used to treat heartburn and stomach ulcers.,52.61,134,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,11.86,78,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,118.3,249,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,117.76,300,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,67.59,108,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,40.08,396,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 10mg,Corticosteroid used to reduce inflammation.,20.36,162,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,80.47,498,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,45.9,485,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 20mg,Relieves pain and reduces fever.,63.04,173,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,89.07,27,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,61.24,384,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,108.67,278,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,81.9,220,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 500mg,Common antibiotic for respiratory infections.,56.98,465,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 10mg,Antihistamine used to treat allergy symptoms.,19.84,337,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,69.91,364,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,87.7,23,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 10mg,Diuretic used to treat fluid retention.,116.75,256,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,81.35,130,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 20mg,Used for pain relief and blood thinning.,38.01,390,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,54.45,414,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,92.22,249,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 50mg,Corticosteroid used to reduce inflammation.,103.77,83,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,33.53,442,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,112.09,98,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,26.04,450,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,53.52,164,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,67.12,487,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 100mg,Nonsteroidal anti-inflammatory drug (NSAID).,12.55,163,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,114.31,152,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,86.41,305,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,60.92,201,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,112.88,93,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,67.41,334,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,15.25,160,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,56.41,422,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,9.08,240,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 100mg,Relieves pain and reduces fever.,49.11,252,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 500mg,Diuretic used to treat fluid retention.,24.02,445,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 10mg,Diuretic used to treat fluid retention.,117.52,101,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,15.03,262,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 10mg,Antihistamine used to treat allergy symptoms.,111.31,126,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,25.89,209,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,83.24,467,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,16.1,303,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,64.43,325,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,91.33,196,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,55.55,264,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,113.27,480,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 100mg,Diuretic used to treat fluid retention.,37.75,260,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,47.82,198,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,55.07,136,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,53.63,158,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,43.96,467,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,34.44,226,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,62.81,282,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 500mg,Used to lower cholesterol and prevent heart disease.,106.4,47,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,116.65,100,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,93.12,355,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,116.19,95,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,103.95,282,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,101.47,462,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 10mg,Quick-relief inhaler for breathing issues.,89.43,426,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,13.12,398,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,11.88,453,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 250mg,Common antibiotic for respiratory infections.,20.63,485,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 10mg,Used for pain relief and blood thinning.,71.82,219,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,110.67,54,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 20mg,Treats high blood pressure and protects kidneys.,71.02,441,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,12.23,120,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 50mg,Used to treat heartburn and stomach ulcers.,18.0,351,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,34.82,477,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,93.02,30,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,95.34,277,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,42.06,37,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,112.69,213,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,32.99,353,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,93.5,79,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,6.75,384,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,115.36,444,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,60.88,260,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,73.98,473,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,93.81,465,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,76.72,289,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,44.35,197,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 10mg,Common antibiotic for respiratory infections.,110.61,360,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,41.62,238,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,77.86,336,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,82.84,129,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,97.94,48,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,45.39,345,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,16.99,99,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,6.0,63,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,55.06,269,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 20mg,Relieves pain and reduces fever.,44.43,20,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 20mg,Treats high blood pressure and protects kidneys.,114.77,369,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,79.19,458,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,48.07,269,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,89.98,378,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,105.89,335,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,84.8,110,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,55.94,33,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 10mg,Antihistamine used to treat allergy symptoms.,104.78,215,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 50mg,Treats high blood pressure and protects kidneys.,79.34,447,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,49.88,210,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,74.4,102,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 100mg,Relieves pain and reduces fever.,7.58,97,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,80.62,79,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 50mg,Corticosteroid used to reduce inflammation.,100.95,137,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,76.14,149,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 100mg,Diuretic used to treat fluid retention.,50.34,384,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,58.98,166,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,63.41,345,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,43.27,167,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 500mg,Used to lower cholesterol and prevent heart disease.,53.69,157,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,109.64,29,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,73.76,412,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,24.42,269,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,71.2,363,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,30.93,228,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,112.89,110,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,20.53,111,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,7.94,483,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,84.76,468,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,57.17,329,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,111.68,152,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 20mg,Relieves pain and reduces fever.,61.32,483,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,37.06,442,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,117.49,471,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,65.38,368,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,50.94,355,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,5.97,438,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,22.15,258,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,57.07,25,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,38.1,295,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,5.3,411,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,93.18,474,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,64.47,333,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,119.83,94,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,12.13,379,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,57.6,45,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,80.7,175,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 500mg,Diuretic used to treat fluid retention.,69.23,389,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,109.05,60,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,116.17,387,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 10mg,Used for pain relief and blood thinning.,112.54,417,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 50mg,Corticosteroid used to reduce inflammation.,101.31,92,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 500mg,Antibiotic used to treat bacterial infections.,83.23,388,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 10mg,Common antibiotic for respiratory infections.,112.22,129,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 50mg,Corticosteroid used to reduce inflammation.,81.54,215,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 20mg,Used for pain relief and blood thinning.,94.07,331,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,77.19,76,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 50mg,Diuretic used to treat fluid retention.,111.51,81,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,46.03,434,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,74.33,384,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,52.5,366,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,77.34,401,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,3.92,317,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,47.53,436,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,46.2,272,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,82.72,37,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,54.1,386,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,86.86,258,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,5.35,91,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 10mg,Diuretic used to treat fluid retention.,22.55,113,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,21.15,473,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,102.82,414,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,16.55,61,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,44.91,223,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,66.46,99,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 10mg,Diuretic used to treat fluid retention.,82.88,33,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,40.28,188,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,43.42,340,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,19.43,200,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,8.7,91,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,31.23,238,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,77.5,282,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,33.37,243,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,66.07,426,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 250mg,Relieves pain and reduces fever.,6.96,357,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,49.99,456,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,18.34,127,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,88.56,375,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,21.33,351,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,47.32,160,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,52.63,145,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,75.38,491,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,98.92,470,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 50mg,Treats high blood pressure and protects kidneys.,11.2,103,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,26.59,325,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,104.71,482,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 10mg,Used to treat heartburn and stomach ulcers.,98.8,361,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 10mg,Used to control high blood sugar in type 2 diabetes.,50.71,195,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,61.93,183,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 10mg,Used to treat heartburn and stomach ulcers.,75.29,286,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,14.23,312,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 50mg,Corticosteroid used to reduce inflammation.,107.64,79,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 100mg,Common antibiotic for respiratory infections.,100.5,183,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,93.55,49,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 10mg,Used to control high blood sugar in type 2 diabetes.,21.32,331,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,21.92,314,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,112.26,30,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,48.06,398,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 250mg,Common antibiotic for respiratory infections.,76.91,207,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 50mg,Diuretic used to treat fluid retention.,60.82,287,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,62.66,241,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,107.27,114,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,43.46,131,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,116.11,450,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 500mg,Antibiotic used to treat bacterial infections.,29.18,333,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,95.94,274,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,18.59,235,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,73.77,334,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,90.37,203,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,31.77,166,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,115.18,438,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,28.8,296,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,98.8,254,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,111.27,249,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,10.94,174,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,81.21,345,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,17.29,198,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,62.62,215,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,40.38,354,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,111.72,74,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,95.78,305,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,12.51,170,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,81.32,266,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,36.29,262,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,96.59,106,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 100mg,Common antibiotic for respiratory infections.,83.03,451,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,119.98,157,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,97.14,162,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,58.32,282,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,44.14,493,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,34.65,32,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,119.4,434,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,35.33,131,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,10.05,447,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,87.0,487,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 100mg,Diuretic used to treat fluid retention.,56.88,187,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,117.3,39,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,20.52,158,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,64.78,429,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,72.51,259,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,37.09,275,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,38.89,445,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,42.09,24,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,31.61,338,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,101.14,242,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,63.2,432,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 10mg,Used to treat heartburn and stomach ulcers.,81.61,360,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,84.23,61,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,116.49,458,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,88.72,253,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,76.27,45,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 500mg,Antibiotic used to treat bacterial infections.,30.88,324,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,112.02,241,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 250mg,Common antibiotic for respiratory infections.,18.64,72,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,33.19,42,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,110.71,47,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,69.52,61,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,53.54,351,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,4.7,104,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,94.37,435,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,78.14,435,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,36.03,445,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 500mg,Common antibiotic for respiratory infections.,29.14,156,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 50mg,Common antibiotic for respiratory infections.,40.42,62,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,101.05,150,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,34.51,396,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,49.33,393,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,39.67,303,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,38.77,69,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,28.49,439,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,25.77,61,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,64.6,330,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,39.37,443,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,108.73,69,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 500mg,Antibiotic used to treat bacterial infections.,82.87,410,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,94.38,174,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,63.22,394,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,24.42,280,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,99.62,395,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,4.76,487,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,51.5,449,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 500mg,Common antibiotic for respiratory infections.,22.1,43,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 10mg,Used for pain relief and blood thinning.,42.02,377,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,44.34,355,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,33.11,32,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,22.14,226,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,118.75,298,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,35.76,303,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 10mg,Used to treat heartburn and stomach ulcers.,86.4,75,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,69.4,436,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 20mg,Used for pain relief and blood thinning.,42.86,382,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,48.67,468,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,101.3,410,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,34.46,216,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,14.9,423,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,114.17,466,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,94.37,339,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,93.5,285,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,88.94,328,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,81.75,478,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 10mg,Used to control high blood sugar in type 2 diabetes.,25.26,29,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,81.53,485,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,113.63,201,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 250mg,Relieves pain and reduces fever.,117.34,397,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,22.9,432,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,86.15,364,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 10mg,Corticosteroid used to reduce inflammation.,43.77,125,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,9.88,348,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,17.36,311,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,101.32,289,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,30.92,254,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,16.49,295,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 10mg,Quick-relief inhaler for breathing issues.,115.73,255,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,117.79,471,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,39.52,195,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,94.84,376,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,66.63,439,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,69.25,45,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,113.74,268,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,98.44,121,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 20mg,Used to treat heartburn and stomach ulcers.,108.88,337,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,19.08,415,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,107.48,339,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,112.8,400,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 50mg,Used to treat heartburn and stomach ulcers.,63.28,214,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 20mg,Treats high blood pressure and protects kidneys.,18.4,124,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,41.4,390,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 100mg,Relieves pain and reduces fever.,45.91,458,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,64.6,257,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,65.25,468,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,22.56,460,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 100mg,Relieves pain and reduces fever.,16.74,162,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,19.92,305,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 100mg,Nonsteroidal anti-inflammatory drug (NSAID).,58.96,53,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 100mg,Common antibiotic for respiratory infections.,29.92,132,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 50mg,Treats high blood pressure and protects kidneys.,98.49,413,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,93.6,308,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,71.8,488,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 50mg,Used to treat depression and anxiety.,13.82,148,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,9.55,227,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,2.28,37,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,86.66,117,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,59.97,152,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,98.39,197,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 250mg,Common antibiotic for respiratory infections.,79.29,99,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 500mg,Common antibiotic for respiratory infections.,29.85,471,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 20mg,Used for pain relief and blood thinning.,54.0,208,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 100mg,Relieves pain and reduces fever.,20.6,91,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 500mg,Common antibiotic for respiratory infections.,10.61,443,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 100mg,Nonsteroidal anti-inflammatory drug (NSAID).,32.35,483,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,40.41,274,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,91.93,450,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 500mg,Used to lower cholesterol and prevent heart disease.,109.25,91,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,58.74,371,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,8.44,267,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,79.46,108,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,17.29,461,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,28.65,155,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 20mg,Relieves pain and reduces fever.,84.41,448,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,99.83,353,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,86.14,456,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 250mg,Diuretic used to treat fluid retention.,74.15,363,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,2.31,128,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,99.56,69,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 250mg,Used to lower cholesterol and prevent heart disease.,110.13,294,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,34.26,358,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 10mg,Used to control high blood sugar in type 2 diabetes.,110.07,320,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 10mg,Used to control high blood sugar in type 2 diabetes.,34.65,312,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 100mg,Diuretic used to treat fluid retention.,9.5,286,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 20mg,Common antibiotic for respiratory infections.,27.46,39,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 250mg,Relieves pain and reduces fever.,11.65,357,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 10mg,Corticosteroid used to reduce inflammation.,53.04,20,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 20mg,Used for pain relief and blood thinning.,34.1,198,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 500mg,Antibiotic used to treat bacterial infections.,110.71,443,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,43.08,252,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,18.95,51,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,65.22,198,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,82.04,259,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,71.06,243,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 250mg,Relieves pain and reduces fever.,54.34,265,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 250mg,Common antibiotic for respiratory infections.,68.73,211,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,96.18,415,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 50mg,Used to treat heartburn and stomach ulcers.,26.85,460,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,78.53,124,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 10mg,Used to control high blood sugar in type 2 diabetes.,51.19,151,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,98.68,330,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,31.47,192,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,4.4,204,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,63.4,143,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,17.98,119,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 20mg,Diuretic used to treat fluid retention.,114.37,134,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 500mg,Treats high blood pressure and protects kidneys.,76.72,329,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,80.44,270,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,21.24,344,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,97.11,261,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,20.91,365,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,112.81,170,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 50mg,Treats high blood pressure and protects kidneys.,76.38,500,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 250mg,Antihistamine used to treat allergy symptoms.,104.95,309,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,36.13,125,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,86.91,400,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 250mg,Relieves pain and reduces fever.,35.36,286,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,100.41,488,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,114.75,58,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,117.36,413,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 50mg,Relieves pain and reduces fever.,115.45,234,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,17.51,373,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,88.9,440,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 50mg,Used to treat heartburn and stomach ulcers.,84.4,451,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 10mg,Common antibiotic for respiratory infections.,119.79,87,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,9.16,284,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,3.17,423,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,22.76,198,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 10mg,Corticosteroid used to reduce inflammation.,77.45,40,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 10mg,Quick-relief inhaler for breathing issues.,85.27,413,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,3.97,39,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 500mg,Nonsteroidal anti-inflammatory drug (NSAID).,6.56,28,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,107.29,233,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,71.32,146,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 10mg,Used for pain relief and blood thinning.,113.91,122,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 50mg,Common antibiotic for respiratory infections.,79.26,487,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 250mg,Common antibiotic for respiratory infections.,84.79,173,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,96.55,253,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,104.86,495,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,111.61,230,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,109.66,411,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,86.09,263,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,68.13,411,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,43.72,256,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,11.77,407,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,61.37,195,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,56.07,88,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,6.38,89,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,60.75,373,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,117.09,83,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,14.66,354,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,119.25,460,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,58.53,356,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 500mg,Used to lower cholesterol and prevent heart disease.,42.29,494,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,29.5,66,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 10mg,Antihistamine used to treat allergy symptoms.,94.63,132,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,42.22,475,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 20mg,Used for pain relief and blood thinning.,54.21,170,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,17.28,360,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,111.43,77,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,31.17,190,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 10mg,Corticosteroid used to reduce inflammation.,32.94,353,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 20mg,Treats high blood pressure and protects kidneys.,102.48,218,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 50mg,Antibiotic used to treat bacterial infections.,91.72,37,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,103.3,379,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,115.43,404,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,38.58,230,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,17.3,282,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,67.01,324,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 100mg,Nonsteroidal anti-inflammatory drug (NSAID).,14.48,125,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,67.13,54,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 10mg,Used for pain relief and blood thinning.,114.41,82,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,92.14,82,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 10mg,Corticosteroid used to reduce inflammation.,46.76,71,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 500mg,Common antibiotic for respiratory infections.,38.41,431,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 50mg,Used to treat heartburn and stomach ulcers.,117.73,268,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,45.98,162,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,53.72,434,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,36.27,374,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,97.53,492,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 50mg,Quick-relief inhaler for breathing issues.,29.78,495,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 500mg,Used to lower cholesterol and prevent heart disease.,71.12,310,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 10mg,Quick-relief inhaler for breathing issues.,66.29,28,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,75.21,109,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,110.01,65,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,57.46,398,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,63.91,52,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,10.78,414,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,101.52,304,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,10.66,500,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,50.1,44,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,104.33,37,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,44.51,330,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,47.9,480,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,9.09,498,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 500mg,Quick-relief inhaler for breathing issues.,41.19,458,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,15.99,100,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 500mg,Used to lower cholesterol and prevent heart disease.,6.67,488,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 500mg,Used for pain relief and blood thinning.,89.8,342,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,44.6,335,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 100mg,Relieves pain and reduces fever.,41.72,185,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,26.12,491,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,49.47,353,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,83.56,425,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,117.06,37,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,102.51,283,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,26.04,153,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,82.71,375,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 20mg,Treats high blood pressure and protects kidneys.,80.64,178,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 250mg,Antibiotic used to treat bacterial infections.,72.23,428,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,17.37,287,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,107.78,463,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,110.88,408,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 50mg,Treats high blood pressure and protects kidneys.,58.59,427,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,78.74,71,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,38.1,469,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,91.53,441,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 250mg,Used to control high blood sugar in type 2 diabetes.,3.97,203,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,22.67,413,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,41.12,352,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,15.87,315,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 10mg,Used to prevent asthma attacks and allergies.,90.41,496,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,45.77,219,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 250mg,Treats high blood pressure and protects kidneys.,83.98,361,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,93.25,459,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 50mg,Common antibiotic for respiratory infections.,18.84,339,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,34.92,208,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,105.46,57,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 250mg,Used for pain relief and blood thinning.,99.36,294,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 500mg,Diuretic used to treat fluid retention.,9.27,388,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 500mg,Common antibiotic for respiratory infections.,48.7,478,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 100mg,Quick-relief inhaler for breathing issues.,60.72,336,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,114.34,67,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,14.29,414,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,17.25,395,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 50mg,Used to prevent asthma attacks and allergies.,51.55,347,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 250mg,Used to lower cholesterol and prevent heart disease.,106.26,384,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 100mg,Used to treat heartburn and stomach ulcers.,79.06,441,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,37.64,95,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,31.28,316,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,33.94,184,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 50mg,Used to treat heartburn and stomach ulcers.,76.97,270,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,23.27,434,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,40.07,122,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 20mg,Treats high blood pressure and protects kidneys.,15.43,325,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,11.85,176,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,68.09,319,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,66.97,51,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,92.74,199,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,118.38,399,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,93.77,139,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 250mg,Quick-relief inhaler for breathing issues.,81.92,351,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 20mg,Used to control high blood sugar in type 2 diabetes.,74.34,157,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 50mg,Diuretic used to treat fluid retention.,118.78,271,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,78.22,85,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 500mg,Corticosteroid used to reduce inflammation.,96.68,373,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 10mg,Treats high blood pressure and protects kidneys.,21.47,179,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 500mg,Nonsteroidal anti-inflammatory drug (NSAID).,97.8,121,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 20mg,Treats high blood pressure and protects kidneys.,104.69,212,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,91.68,384,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 500mg,Used to treat depression and anxiety.,32.1,160,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 50mg,Diuretic used to treat fluid retention.,34.7,487,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,116.12,247,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 100mg,Used for pain relief and blood thinning.,96.15,49,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,50.69,328,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,119.0,178,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,18.32,171,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 250mg,Used to treat depression and anxiety.,107.99,473,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,91.48,27,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 500mg,Used to prevent asthma attacks and allergies.,90.16,188,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 50mg,Diuretic used to treat fluid retention.,17.89,232,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 100mg,Common antibiotic for respiratory infections.,19.71,303,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 10mg,Diuretic used to treat fluid retention.,98.12,124,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,49.77,69,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 20mg,Used to lower cholesterol and prevent heart disease.,51.85,208,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,62.74,26,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,114.4,155,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,57.65,245,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,84.47,374,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 100mg,Antibiotic used to treat bacterial infections.,94.34,159,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,87.96,271,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 250mg,Used to prevent asthma attacks and allergies.,97.18,77,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 100mg,Common antibiotic for respiratory infections.,33.7,124,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 100mg,Corticosteroid used to reduce inflammation.,4.65,339,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 250mg,Used to lower cholesterol and prevent heart disease.,41.95,111,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 250mg,Used to treat heartburn and stomach ulcers.,39.41,436,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 10mg,Used to treat depression and anxiety.,7.48,173,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 250mg,Relieves pain and reduces fever.,59.54,227,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 250mg,Corticosteroid used to reduce inflammation.,97.02,341,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 20mg,Antihistamine used to treat allergy symptoms.,61.14,486,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 500mg,Used to treat heartburn and stomach ulcers.,118.49,465,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 20mg,Antibiotic used to treat bacterial infections.,49.08,217,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,95.68,206,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 100mg,Used to lower cholesterol and prevent heart disease.,60.54,396,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 500mg,Antihistamine used to treat allergy symptoms.,80.4,478,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 250mg,Relieves pain and reduces fever.,43.21,444,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Losartan 100mg,Treats high blood pressure and protects kidneys.,100.6,154,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 50mg,Used to control high blood sugar in type 2 diabetes.,59.92,321,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,95.31,244,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,18.11,315,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 500mg,Used to control high blood sugar in type 2 diabetes.,109.72,471,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,113.52,60,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,89.15,415,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 10mg,Nonsteroidal anti-inflammatory drug (NSAID).,106.76,313,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 50mg,Relieves pain and reduces fever.,72.08,38,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 20mg,Nonsteroidal anti-inflammatory drug (NSAID).,117.42,317,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,54.01,181,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Azithromycin 50mg,Common antibiotic for respiratory infections.,46.13,277,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Furosemide 250mg,Diuretic used to treat fluid retention.,113.98,39,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 10mg,Used to lower cholesterol and prevent heart disease.,90.04,203,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,12.8,496,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 20mg,Used to treat depression and anxiety.,13.66,258,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 500mg,Nonsteroidal anti-inflammatory drug (NSAID).,59.28,403,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,73.37,455,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,20.83,200,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Metformin 100mg,Used to control high blood sugar in type 2 diabetes.,67.2,183,Antidiabetic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 20mg,Relieves pain and reduces fever.,23.64,418,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 250mg,Nonsteroidal anti-inflammatory drug (NSAID).,101.55,91,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,75.25,331,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Albuterol 20mg,Quick-relief inhaler for breathing issues.,8.83,455,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Amoxicillin 10mg,Antibiotic used to treat bacterial infections.,64.62,477,Antibiotic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Prednisone 20mg,Corticosteroid used to reduce inflammation.,15.19,296,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,37.98,58,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Omeprazole 20mg,Used to treat heartburn and stomach ulcers.,62.16,369,Gastrointestinal,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Ibuprofen 50mg,Nonsteroidal anti-inflammatory drug (NSAID).,50.67,196,Anti-inflammatory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 100mg,Antihistamine used to treat allergy symptoms.,72.46,435,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Sertraline 100mg,Used to treat depression and anxiety.,13.51,385,Neurological,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 20mg,Used to prevent asthma attacks and allergies.,19.45,111,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 10mg,Relieves pain and reduces fever.,112.32,398,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Aspirin 50mg,Used for pain relief and blood thinning.,97.77,436,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Montelukast 100mg,Used to prevent asthma attacks and allergies.,64.03,94,Respiratory,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Cetirizine 50mg,Antihistamine used to treat allergy symptoms.,71.38,297,Antihistamine,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Atorvastatin 50mg,Used to lower cholesterol and prevent heart disease.,107.44,119,Cardiac,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop
+Paracetamol 500mg,Relieves pain and reduces fever.,21.35,184,Analgesic,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=600&auto=format&fit=crop

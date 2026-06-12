@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AeroDrop | Medicines</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container-fluid px-5 mt-4">">
+
+    <h2 class="text-center mb-4">💊 Available Medicines</h2>
+
+    <div class="row">
+        {% for med in medicines %}
+        <div class="col-md-3 mb-4">
+
+            <div class="card">
+
+                <!-- IMAGE FIXED -->
+                {% if med[6] and med[6] != '' %}
+                <img src="{{ url_for('static', filename='uploads/' + med[6]) }}">
+                {% else %}
+                <img src="{{ url_for('static', filename='uploads/default.png') }}">
+                {% endif %}
+
+                <div class="card-body text-center">
+
+                    <h5>{{ med[1] }}</h5>
+
+                    <p class="category">{{ med[5] }}</p>
+
+                    <p class="price">Rs. {{ med[3] }}</p>
+
+                    <p style="font-size: 0.85rem;">Stock: {{ med[4] }}</p>
+
+                    <a href="{{ url_for('medicine_detail', id=med[0], username=username) }}"
+                       class="btn-view">
+                        View Details
+                    </a>
+                    <a href="/cart/{{username}}" class="btn btn-main">View Cart</a>
+
+                </div>
+
+            </div>
+
+        </div>
+        {% endfor %}
+    </div>
+
+</div>
+
+</body>
+</html>

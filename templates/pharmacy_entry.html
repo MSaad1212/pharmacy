@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AeroDrop | Pharmacy Login</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+    <div class="login-card">
+
+        <div class="brand">✈️ AeroDrop</div>
+
+        <div class="text-center">
+            <div class="title">Pharmacy Portal 🏥</div>
+            <div class="subtitle">Enter your pharmacy ID and password</div>
+        </div>
+
+        <form method="POST">
+            <div class="mb-3">
+                <label for="username">Pharmacy ID</label>
+                <input type="text" class="form-control" id="username" name="username"
+                       placeholder="Enter pharmacy ID" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="password">Password</label>
+                <input type="password" class="form-control" id="password" name="password"
+                       placeholder="Enter password" required>
+            </div>
+
+            <button type="submit" class="btn btn-login w-100">Login</button>
+        </form>
+
+        <a href="{{ url_for('home') }}" class="btn btn-back w-100 mt-3">← Back to Home</a>
+
+    </div>
+</div>
+
+</body>
+</html>

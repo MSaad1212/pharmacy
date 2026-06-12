@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Detail</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container-fluid px-5 mt-5">
+
+    <div class="glass-card p-4">
+
+        <!-- TOP SECTION (IMAGE + BASIC INFO) -->
+        <div class="row align-items-center">
+
+            <!-- IMAGE LEFT -->
+            <div class="col-md-5 text-center">
+                {% if med[6] %}
+                <img src="{{ url_for('static', filename='uploads/' + med[6]) }}" 
+                     class="img-fluid rounded shadow" style="max-height: 300px;">
+                {% else %}
+                <img src="{{ url_for('static', filename='uploads/default.png') }}" 
+                     class="img-fluid rounded shadow" style="max-height: 300px;">
+                {% endif %}
+            </div>
+
+            <!-- INFO RIGHT -->
+            <div class="col-md-7">
+
+                <h2 class="mb-3">{{ med[1] }}</h2>
+
+                <h3 class="text-info mb-3">Rs. {{ med[3] }}</h3>
+
+                <p><strong>Stock:</strong> {{ med[4] }}</p>
+
+                <!-- ADD TO CART -->
+                <form action="{{ url_for('add_to_cart', id=med[0], username=username) }}" method="POST" class="mt-4">
+                    <div class="d-flex gap-2">
+                        <input type="number" name="qty" value="1" min="1" class="form-control w-25">
+                        <button class="btn btn-main px-4">Add to Cart</button>
+                    </div>
+                </form>
+
+                <a href="/medicines/{{username}}" class="btn btn-back mt-3">Back</a>
+
+            </div>
+        </div>
+
+        <!-- DESCRIPTION FULL WIDTH BELOW -->
+        <hr class="my-4">
+
+        <div>
+            <h4>Description</h4>
+            <p class="text-info" style="font-size: 18px; line-height: 1.6;">
+                {{ med[2] }}
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

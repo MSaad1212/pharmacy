@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Orders</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container-fluid px-5 mt-5">
+
+<h2 class="mb-4">My Orders</h2>
+
+<table class="table table-dark text-center">
+<tr>
+<th>ID</th>
+<th>Medicine</th>
+<th>Qty</th>
+<th>Status</th>
+</tr>
+
+{% for o in orders %}
+<tr>
+<td>{{ o[0] }}</td>
+<td>{{ o[1] }}</td>
+<td>{{ o[2] }}</td>
+<td>
+    {% if o[3] == 'Pending' %}
+        Pending Verification
+    {% elif o[3] == 'Confirmed' %}
+        Confirmed (10-15 min delivery)
+    {% else %}
+        Delivered
+    {% endif %}
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+</body>
+</html>

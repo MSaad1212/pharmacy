@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-white">
+    {% include 'pharmacy_nav.html' %}
+    <div class="container mt-4">
+        <h3 class="text-info">Incoming Orders</h3>
+        <table class="table table-dark table-hover mt-3">
+            <thead class="table-info text-dark">
+                <tr><th>ID</th><th>Customer</th><th>Items</th><th>Receipt</th><th>Status</th><th>Action</th></tr>
+            </thead>
+            <tbody>
+                {% set displayed = [] %}
+                {% for o in orders %}
+                {% if o[0] not in displayed %}
+                <tr>
+                    <td>#{{ o[0] }}</td>
+                    <td><b>{{ o[1] }}</b><br><small>{{ o[6] }}</small></td>
+                    <td>
+                        {% for item in orders if item[0] == o[0] %}
+                            <span class="badge bg-secondary">{{ item[2] }} (x{{ item[3] }})</span><br>
+                        {% endfor %}
+                    </td>
+                    <td><a href="{{ o[5] | image_src }}" target="_blank"><img src="{{ o[5] | image_src }}" width="50"></a></td>
+                    <td><span class="badge {% if o[4]=='Pending' %}bg-warning{% else %}bg-success{% endif %}">{{ o[4] }}</span></td>
+                    <td>{% if o[4]=='Pending' %}<a href="/confirm_order/{{o[0]}}/{{username}}" class="btn btn-sm btn-info">Confirm</a>{% endif %}</td>
+                </tr>
+                {% set _ = displayed.append(o[0]) %}
+                {% endif %}
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

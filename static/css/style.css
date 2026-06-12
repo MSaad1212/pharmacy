@@ -1,0 +1,317 @@
+/* ===== GLOBAL SETTINGS ===== */
+:root {
+    --primary: #00d2ff;        /* Electric Cyan */
+    --secondary: #3a7bd5;      /* Tech Blue */
+    --glass-bg: rgba(20, 20, 20, 0.7); /* Dark semi-transparent */
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --text-light: rgba(255, 255, 255, 0.9);
+    --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    /* Use very low opacity (0.3 to 0.5) to let the image show through */
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),
+                url("../uploads/drone_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    animation: fadeIn 0.6s ease-in-out;
+    /* Add this line to your body selector */
+    backdrop-filter: brightness(1.2);
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== CONTAINERS ===== */
+.main-container {
+    min-height: 100vh;
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.center-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* ===== MEDICINE CARDS (The Fix) ===== */
+.card {
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: var(--card-shadow);
+    margin-bottom: 25px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary) !important;
+    box-shadow: 0 15px 35px rgba(0, 210, 255, 0.2);
+}
+
+.card-body {
+    background: transparent !important;
+    color: white !important;
+    text-align: center;
+}
+
+.card-title {
+    font-weight: 600;
+    color: white;
+}
+
+.card-text {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* Card Images */
+.card img {
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--glass-border);
+    /* In case your medicine images have white backgrounds, this softens them */
+    filter: brightness(0.9); 
+}
+
+/* ===== BUTTONS & LINKS ===== */
+
+/* ===== UPDATED BUTTON & LINK VISIBILITY ===== */
+
+/* Container for alignment */
+.card-body .d-flex {
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* "View Details" - Vibrant Cyan */
+.view-details, 
+.card-body a[href*="details"], 
+.card-body a:first-of-type {
+    color: #00d2ff !important; 
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    transition: 0.3s ease;
+}
+
+.view-details:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 10px #00d2ff;
+}
+
+/* "View Cart" - Making it a visible solid button */
+.btn-view-cart, 
+.btn-primary,
+.card-body a.btn {
+    background: linear-gradient(135deg, #00d2ff, #3a7bd5) !important;
+    color: #ffffff !important; /* Forces text to be white */
+    border: none !important;
+    padding: 10px 20px !important;
+    border-radius: 8px !important;
+    font-weight: 700 !important;
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    display: inline-block !important;
+    text-decoration: none !important;
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4) !important;
+    opacity: 1 !important; /* Ensures it isn't faded out */
+    visibility: visible !important;
+}
+
+.btn-view-cart:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 210, 255, 0.6) !important;
+    filter: brightness(1.1);
+}
+
+/* Stock Text Visibility */
+.card-body p, .card-body span {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+/* ===== EXISTING UI ELEMENTS (DASHBOARD/LOGIN) ===== */
+.glass-card {
+    width: 100%;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+}
+
+.form-control {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--glass-border);
+    color: white;
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    background: rgba(255,255,255,0.1);
+    border-color: var(--primary);
+    box-shadow: 0 0 10px rgba(0, 210, 255, 0.2);
+    color: white;
+}
+
+/* ===== MISC ===== */
+.container-fluid {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.row { margin: 0; }
+
+.title { font-weight: 600; font-size: 1.8rem; }
+/* ===== PRODUCT DETAILS PAGE FIXES ===== */
+
+/* 1. Make the "Add to Cart" Button Pop */
+button, 
+.add-to-cart-btn, 
+input[type="submit"],
+[value="Add to Cart"] {
+    background: linear-gradient(135deg, #00d2ff, #3a7bd5) !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 10px 25px !important;
+    border-radius: 8px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    cursor: pointer !important;
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3) !important;
+    transition: all 0.3s ease !important;
+    opacity: 1 !important;
+    display: inline-block !important;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 210, 255, 0.5) !important;
+}
+
+/* 2. Fix the "Back" Link Visibility */
+a:contains("Back"), 
+.back-link,
+a[href*="index"],
+a[href*="dashboard"] {
+    color: #00d2ff !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    display: inline-block !important;
+    margin-top: 15px !important;
+    transition: 0.3s !important;
+}
+
+a:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 8px #00d2ff !important;
+}
+
+/* 3. Fix the Quantity Input Box */
+input[type="number"], 
+.quantity-input {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: white !important;
+    padding: 8px !important;
+    border-radius: 5px !important;
+    margin-right: 10px !important;
+}
+
+/* 4. Ensure "Stock" and Labels are White */
+.product-details p, 
+.product-details span, 
+label {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* ===== CART PAGE ACTIONS ===== */
+
+/* The Primary Checkout Button (already has btn-main class) */
+.btn-main {
+    background: linear-gradient(135deg, var(--primary), var(--secondary)) !important;
+    border: none !important;
+    font-weight: 600 !important;
+    color: white !important;
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
+}
+
+/* The New Continue Shopping Button */
+.btn-continue {
+    background: transparent !important;
+    color: var(--primary) !important;
+    border: 2px solid var(--primary) !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-continue:hover {
+    background: rgba(0, 210, 255, 0.1) !important;
+    color: white !important;
+    border-color: white !important;
+    transform: translateY(-2px);
+}
+
+/* Table styling for better visibility on black bg */
+.table-dark {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: var(--glass-border) !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+/* ===== CHECKOUT PAGE ENHANCEMENTS ===== */
+
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+textarea.form-control {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    color: white;
+}
+
+.payment-box {
+    background: rgba(0, 210, 255, 0.1);
+    border: 1px dashed var(--primary);
+    border-radius: 10px;
+}
+
+.text-cyan {
+    color: #00d2ff;
+    font-weight: bold;
+}
+
+/* Fix for horizontal line in dark mode */
+hr.bg-light {
+    opacity: 0.2;
+}
+
+/* Ensure the total text stands out */
+.text-warning {
+    color: #ffcc00 !important;
+}

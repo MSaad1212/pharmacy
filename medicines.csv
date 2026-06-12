@@ -1,0 +1,11 @@
+Name,Description,Price,Quantity,Category
+Paracetamol,Pain reliever and fever reducer,2.5,100,Medicine
+Ibuprofen,Anti-inflammatory painkiller,3.0,80,Medicine
+Amoxicillin,Antibiotic for bacterial infections,5.5,60,Medicine
+Cetirizine,Antihistamine for allergies,1.8,120,Medicine
+Metformin,Used to treat type 2 diabetes,4.2,70,Medicine
+Omeprazole,Reduces stomach acid,3.5,90,Medicine
+Aspirin,Pain reliever and blood thinner,2.0,110,Medicine
+Azithromycin,Antibiotic for infections,6.0,50,Medicine
+Loperamide,Treats diarrhea,1.5,75,Medicine
+Salbutamol,Relieves asthma symptoms,7.0,40,Medicine

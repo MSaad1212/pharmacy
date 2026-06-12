@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AeroDrop ✈️</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Poppins', sans-serif;
+
+            /* Background image */
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+                        url("{{ url_for('static', filename='uploads/drone_bg.png') }}");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .main-container {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .title {
+            font-size: 3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 40px;
+        }
+
+        .role-card {
+            width: 260px;
+            padding: 25px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .role-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        .role-card i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .role-card h3 {
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .role-card p {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.7);
+        }
+
+        .cards-wrapper {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* Different subtle colors */
+        .patient-card {
+            border-color: rgba(79,172,254,0.5);
+        }
+
+        .pharmacy-card {
+            border-color: rgba(67,233,123,0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="main-container text-center">
+
+    <div class="title">
+        ✈️ AeroDrop
+    </div>
+
+    <div class="subtitle">
+        Smart Drone-Based Online Pharmacy System
+    </div>
+
+    <div class="cards-wrapper">
+
+        <div class="role-card patient-card"
+             onclick="location.href='{{ url_for('patient_entry') }}'">
+            <i class="fa-solid fa-user"></i>
+            <h3>Patient</h3>
+            <p>Order medicines quickly and get them delivered with ease.</p>
+        </div>
+
+        <div class="role-card pharmacy-card"
+             onclick="location.href='{{ url_for('pharmacy_entry') }}'">
+            <i class="fa-solid fa-building-medical"></i>
+            <h3>Pharmacy</h3>
+            <p>Manage inventory and track orders efficiently.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
